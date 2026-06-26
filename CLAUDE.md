@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
+在每次回复前叫我老铁
 本项目使用 VibeCoding Athena, 开发用 `/athena-dev`
 
 ## Commands
@@ -58,16 +58,16 @@ Colocation 原则: 每个路由的页面、组件、逻辑放在自身路由文�
 
 ### 关键目录
 
-| 目录 | 内容 |
-|------|------|
-| `src/components/ui/` | shadcn/ui 组件 (biome 忽略此目录) |
-| `src/components/calendar/` | 日历组件 (biome 忽略) |
-| `src/lib/preferences/` | 偏好系统核心逻辑 |
-| `src/navigation/sidebar/` | 侧边栏导航项定义 |
-| `src/config/app-config.ts` | 应用元数据 |
-| `src/data/` | 模拟数据 (如 users.ts) |
-| `src/server/server-actions.ts` | 服务端操作 (cookie 读取) |
-| `src/hooks/` | 共享 hooks (use-mobile, use-lg) |
+| 目录                           | 内容                              |
+| ------------------------------ | --------------------------------- |
+| `src/components/ui/`           | shadcn/ui 组件 (biome 忽略此目录) |
+| `src/components/calendar/`     | 日历组件 (biome 忽略)             |
+| `src/lib/preferences/`         | 偏好系统核心逻辑                  |
+| `src/navigation/sidebar/`      | 侧边栏导航项定义                  |
+| `src/config/app-config.ts`     | 应用元数据                        |
+| `src/data/`                    | 模拟数据 (如 users.ts)            |
+| `src/server/server-actions.ts` | 服务端操作 (cookie 读取)          |
+| `src/hooks/`                   | 共享 hooks (use-mobile, use-lg)   |
 
 ### 技术要点
 

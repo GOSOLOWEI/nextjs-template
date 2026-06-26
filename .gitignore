@@ -36,3 +36,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .ai_state/
+
+# local tool runtime state (Codex / Athena agents / Claude worktrees)
+.codex/
+.agents/
+.claude/worktrees/

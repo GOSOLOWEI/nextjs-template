@@ -5,8 +5,8 @@ export default function Page() {
   return (
     <div className="flex flex-col gap-4">
       <div>
-        <h2 className="text-3xl tracking-tight">Welcome back!</h2>
-        <p className="text-muted-foreground">Here's a list of your tasks for this month!</p>
+        <h2 className="text-3xl tracking-tight">欢迎回来！</h2>
+        <p className="text-muted-foreground">以下是您本月待完成的任务列表！</p>
       </div>
       <Tasks data={tasks} />
     </div>

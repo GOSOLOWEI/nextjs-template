@@ -38,7 +38,7 @@ export function DateRangePicker({ value, onChange }: DateRangePickerProps) {
             ? dateRange.to
               ? `${format(dateRange.from, "d MMM yyyy")} - ${format(dateRange.to, "d MMM yyyy")}`
               : format(dateRange.from, "d MMM yyyy")
-            : "Select date"}
+            : "选择日期"}
         </Button>
       </PopoverTrigger>
       <PopoverContent className="w-auto overflow-hidden p-0" align="end">

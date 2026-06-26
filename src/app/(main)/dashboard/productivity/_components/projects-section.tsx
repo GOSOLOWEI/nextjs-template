@@ -15,7 +15,7 @@ const projects = [
     status: "In Progress",
     description: "Ship better, ship smarter.",
     progress: 68,
-    due: `Due ${format(addDays(today, 9), "MMM d")}`,
+    due: `截止 ${format(addDays(today, 9), "MMM d")}`,
     icon: Orbit,
   },
   {
@@ -23,7 +23,7 @@ const projects = [
     status: "Planning",
     description: "Clean, modern, and fast.",
     progress: 42,
-    due: `Due ${format(addDays(today, 21), "MMM d")}`,
+    due: `截止 ${format(addDays(today, 21), "MMM d")}`,
     icon: Globe,
   },
   {
@@ -31,7 +31,7 @@ const projects = [
     status: "Planning",
     description: "Trim first-run steps.",
     progress: 31,
-    due: `Due ${format(addDays(today, 18), "MMM d")}`,
+    due: `截止 ${format(addDays(today, 18), "MMM d")}`,
     icon: ClipboardCheck,
   },
 ] as const;
@@ -40,23 +40,23 @@ export function ProjectsSection() {
   return (
     <section className="flex flex-col gap-2">
       <div className="flex items-center justify-between gap-4">
-        <h2 className="text-xl tracking-tight">Projects</h2>
+        <h2 className="text-xl tracking-tight">项目</h2>
         <div className="flex items-center gap-2">
           <Select defaultValue="active">
             <SelectTrigger className="w-28">
-              <SelectValue placeholder="Active" />
+              <SelectValue placeholder="进行中" />
             </SelectTrigger>
             <SelectContent>
               <SelectGroup>
-                <SelectItem value="active">Active</SelectItem>
-                <SelectItem value="planning">Planning</SelectItem>
-                <SelectItem value="completed">Completed</SelectItem>
+                <SelectItem value="active">进行中</SelectItem>
+                <SelectItem value="planning">计划中</SelectItem>
+                <SelectItem value="completed">已完成</SelectItem>
               </SelectGroup>
             </SelectContent>
           </Select>
           <Button variant="outline">
             <Plus data-icon="inline-start" />
-            New
+            新建
           </Button>
         </div>
       </div>

@@ -21,7 +21,7 @@ import {
   Users,
 } from "lucide-react";
 
-export type NavBadge = "new" | "soon";
+export type NavBadge = "新" | "待定";
 
 export interface NavSubItem {
   id: string;
@@ -62,11 +62,11 @@ export interface NavGroup {
 export const sidebarItems: NavGroup[] = [
   {
     id: 1,
-    label: "Dashboards",
+    label: "仪表板",
     items: [
       {
         id: "default",
-        title: "Default",
+        title: "默认",
         url: "/dashboard/default",
         icon: LayoutDashboard,
       },
@@ -78,141 +78,141 @@ export const sidebarItems: NavGroup[] = [
       },
       {
         id: "finance",
-        title: "Finance",
+        title: "财务",
         url: "/dashboard/finance",
         icon: Banknote,
       },
       {
         id: "analytics",
-        title: "Analytics",
+        title: "分析",
         url: "/dashboard/analytics",
         icon: Gauge,
       },
       {
         id: "productivity",
-        title: "Productivity",
+        title: "生产力",
         url: "/dashboard/productivity",
         icon: ListTodo,
       },
       {
         id: "ecommerce",
-        title: "E-commerce",
+        title: "电商",
         url: "/dashboard/ecommerce",
         icon: ShoppingBag,
       },
       {
         id: "academy",
-        title: "Academy",
+        title: "学院",
         url: "/dashboard/academy",
         icon: GraduationCap,
       },
       {
         id: "logistics",
-        title: "Logistics",
+        title: "物流",
         url: "/dashboard/logistics",
         icon: Forklift,
       },
       {
         id: "infrastructure",
-        title: "Infrastructure",
+        title: "基础设施",
         url: "/dashboard/infrastructure",
         icon: Server,
-        badge: "new",
+        badge: "新",
       },
     ],
   },
   {
     id: 2,
-    label: "Pages",
+    label: "页面",
     items: [
       {
         id: "email",
-        title: "Email",
+        title: "邮件",
         url: "/dashboard/mail",
         icon: Mail,
       },
       {
         id: "chat",
-        title: "Chat",
+        title: "聊天",
         url: "/dashboard/chat",
         icon: MessageSquare,
       },
       {
         id: "calendar",
-        title: "Calendar",
+        title: "日历",
         url: "/dashboard/calendar",
         icon: Calendar,
       },
       {
         id: "kanban",
-        title: "Kanban",
+        title: "看板",
         url: "/dashboard/kanban",
         icon: Kanban,
       },
       {
         id: "tasks",
-        title: "Tasks",
+        title: "任务",
         url: "/dashboard/tasks",
         icon: CheckSquare,
-        badge: "new",
+        badge: "新",
       },
       {
         id: "invoice",
-        title: "Invoice",
+        title: "发票",
         url: "/dashboard/invoice",
         icon: ReceiptText,
       },
       {
         id: "users",
-        title: "Users",
+        title: "用户",
         url: "/dashboard/users",
         icon: Users,
       },
       {
         id: "roles",
-        title: "Roles",
+        title: "角色",
         url: "/dashboard/roles",
         icon: Lock,
       },
       {
         id: "authentication",
-        title: "Authentication",
+        title: "认证",
         icon: Fingerprint,
         subItems: [
-          { id: "auth-login-v1", title: "Login v1", url: "/auth/v1/login", newTab: true },
-          { id: "auth-login-v2", title: "Login v2", url: "/auth/v2/login", newTab: true },
-          { id: "auth-register-v1", title: "Register v1", url: "/auth/v1/register", newTab: true },
-          { id: "auth-register-v2", title: "Register v2", url: "/auth/v2/register", newTab: true },
+          { id: "auth-login-v1", title: "登录 v1", url: "/auth/v1/login", newTab: true },
+          { id: "auth-login-v2", title: "登录 v2", url: "/auth/v2/login", newTab: true },
+          { id: "auth-register-v1", title: "注册 v1", url: "/auth/v1/register", newTab: true },
+          { id: "auth-register-v2", title: "注册 v2", url: "/auth/v2/register", newTab: true },
         ],
       },
     ],
   },
   {
     id: 3,
-    label: "Legacy",
+    label: "旧版",
     items: [
       {
         id: "legacy-dashboards",
-        title: "Dashboards",
+        title: "仪表板",
         subItems: [
-          { id: "legacy-default", title: "Default V1", url: "/dashboard/default-v1" },
+          { id: "legacy-default", title: "默认 V1", url: "/dashboard/default-v1" },
           { id: "legacy-crm", title: "CRM V1", url: "/dashboard/crm-v1" },
-          { id: "legacy-finance", title: "Finance V1", url: "/dashboard/finance-v1" },
-          { id: "legacy-analytics", title: "Analytics V1", url: "/dashboard/analytics-v1" },
+          { id: "legacy-finance", title: "财务 V1", url: "/dashboard/finance-v1" },
+          { id: "legacy-analytics", title: "分析 V1", url: "/dashboard/analytics-v1" },
         ],
       },
     ],
   },
   {
     id: 4,
-    label: "Misc",
+    label: "其他",
     items: [
       {
         id: "others",
-        title: "Others",
+        title: "其他",
         url: "/dashboard/coming-soon",
         icon: SquareArrowUpRight,
-        badge: "soon",
+        badge: "待定",
         disabled: true,
       },
     ],

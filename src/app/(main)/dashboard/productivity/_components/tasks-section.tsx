@@ -30,23 +30,23 @@ export function TasksSection() {
   return (
     <section className="flex flex-col gap-2">
       <div className="flex items-center justify-between gap-4">
-        <h2 className="text-xl tracking-tight">Tasks</h2>
+        <h2 className="text-xl tracking-tight">任务</h2>
         <div className="flex items-center gap-2">
           <Select defaultValue="today">
             <SelectTrigger className="w-30">
-              <SelectValue placeholder="Today" />
+              <SelectValue placeholder="今天" />
             </SelectTrigger>
             <SelectContent>
               <SelectGroup>
-                <SelectItem value="today">Today</SelectItem>
-                <SelectItem value="tomorrow">Tomorrow</SelectItem>
-                <SelectItem value="this-week">This Week</SelectItem>
+                <SelectItem value="today">今天</SelectItem>
+                <SelectItem value="tomorrow">明天</SelectItem>
+                <SelectItem value="this-week">本周</SelectItem>
               </SelectGroup>
             </SelectContent>
           </Select>
           <Button>
             <Plus data-icon="inline-start" />
-            New Task
+            新建任务
           </Button>
         </div>
       </div>

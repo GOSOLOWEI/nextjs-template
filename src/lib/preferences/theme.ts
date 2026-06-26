@@ -28,6 +28,22 @@ export const THEME_PRESET_OPTIONS = [
     },
   },
   {
+    label: "Douyin (抖音风)",
+    value: "douyin",
+    primary: {
+      light: "oklch(0.547 0.225 263.83)",
+      dark: "oklch(0.66 0.2 263.83)",
+    },
+  },
+  {
+    label: "Feishu (飞书风)",
+    value: "feishu",
+    primary: {
+      light: "oklch(0.546 0.213 264.05)",
+      dark: "oklch(0.68 0.18 264)",
+    },
+  },
+  {
     label: "Soft Pop",
     value: "soft-pop",
     primary: {

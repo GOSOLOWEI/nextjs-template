@@ -73,7 +73,7 @@ export default async function Layout({ children }: Readonly<{ children: ReactNod
                   href="https://github.com/arhamkhnz/next-shadcn-admin-dashboard"
                   target="_blank"
                   rel="noreferrer"
-                  aria-label="Open GitHub repository"
+                  aria-label="打开 GitHub 仓库"
                 >
                   <SimpleIcon icon={siGithub} className="fill-primary-foreground" />
                 </Link>

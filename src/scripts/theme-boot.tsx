@@ -5,7 +5,13 @@
  *
  * Runs early in <head> to apply the correct data attributes before hydration,
  * preventing layout or theme flicker and keeping RootLayout fully static.
+ *
+ * Uses next/script with strategy="beforeInteractive" so the script is inlined
+ * into the initial HTML and executes before React hydration — avoids the
+ * React 19 "script inside component" console warning.
  */
+import Script from "next/script";
+
 import { PREFERENCE_DEFAULTS, PREFERENCE_PERSISTENCE } from "@/lib/preferences/preferences-config";
 
 export function ThemeBootScript() {
@@ -108,6 +114,6 @@ export function ThemeBootScript() {
     })();
   `;
 
-  /* biome-ignore lint/security/noDangerouslySetInnerHtml: required for pre-hydration boot script */
-  return <script dangerouslySetInnerHTML={{ __html: code }} />;
+  /* biome-ignore lint/security/noDangerouslySetInnerHtml: inline boot script must run before hydration */
+  return <Script id="theme-boot" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: code }} />;
 }

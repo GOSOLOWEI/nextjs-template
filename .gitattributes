@@ -1,0 +1,5 @@
+# Force LF for shell scripts (husky hooks + npm scripts) to keep them executable on Windows.
+# Required because core.autocrlf=true rewrites LF→CRLF on checkout, breaking husky shebangs.
+.husky/*  text eol=lf
+*.sh      text eol=lf
+.gitattributes  text eol=lf
